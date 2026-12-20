@@ -1,0 +1,11 @@
+{
+  "version": "0.8.1",
+  "notes": "Testversion für das App-Update.",
+  "pub_date": "2026-12-20T16:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdWtXVGkyL0hOQjFLbTRnWVRLUEtJTEE3cmVaVHJEVEdqR1dqUFd2Zk9Nc3NEL2ptbThrRVoxRVBTcXZLaUlGVFVHNXpXeWUvcUx0bzNQcWlENFNncEdET3hWZkdoUHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzMjA0CWZpbGU6RGVza3N0YW5kIFBsdXNfMC44LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4xCjhNenNvdk1VcVJHSGM4aTV2T25nakx3Vjk4eHEwWUdsZDZUMTIwbHR3bFhOVVovTnEvQjhUcVlJTnJTZG9YT3Q4VXYzc2VQYVZMOXA2OVBlbHBBcEFnPT0K",
+      "url": "https://github.com/devlvl-tech/deskstand-releases/releases/download/app-v0.8.1/Deskstand.Plus_0.8.1_x64-setup.exe"
+    }
+  }
+}
